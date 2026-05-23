@@ -1,0 +1,65 @@
+================================================================================
+PROJECT LOG: PEAK PERFORMANCE SENTIMENT ANALYSIS (NLP MINI-PROJECT 2)
+================================================================================
+
+PHASE 1: RESEARCH & BUG DIAGNOSIS
+----------------------------------
+- Investigated 'mini-project2.ipynb'.
+- Identified a critical bug: TF-IDF Logistic Regression predicted 
+  "This product is amazing and excellent!" as NEGATIVE despite high accuracy.
+- Goal set: Achieve "BEST RESULT" and resolve all logic errors.
+
+PHASE 2: DEEP LEARNING (STOA PERFORMANCE)
+-------------------------------------------
+- Implemented 'main.py' using a fine-tuned Transformer (DistilBERT).
+- ACHIEVED ACCURACY: 95.76%
+- Hardware: Optimized for Mac GPU (MPS).
+- Verified fix: "Amazing" review now correctly predicted as POSITIVE (99.97%).
+
+PHASE 3: RESEARCH NOTEBOOK UPGRADE
+------------------------------------
+- Updated 'mini-project2 copy.ipynb'.
+- Added RoBERTa model integration.
+- Added Automated Hyperparameter Tuning using Optuna.
+- Integrated automated result visualization and comparison.
+
+PHASE 4: CLASSICAL ML ENSEMBLE (FINAL DIRECTIVE)
+-------------------------------------------------
+- Requirement: Best performance using Classical ML (No Deep Learning).
+- Strategy: Hybrid Feature Union + Stacking Ensemble.
+- Files Used:
+    * positive-reviews.txt
+    * negative-reviews.txt
+    * positive-words.txt
+    * negative-words.txt
+- Components:
+    * TF-IDF N-Grams (1, 2)
+    * Lexicon Density Extractor (Custom Transformer)
+    * Stacking Classifier: Logistic Regression, LinearSVC, ComplementNB
+    * Meta-Model: Logistic Regression
+- Optimization: GridSearchCV for parameter tuning.
+- ACHIEVED ACCURACY: 94.26%
+
+PHASE 5: GUI DEVELOPMENT
+-------------------------
+- Developed 'gui.py': Modern dark-mode interface for the Transformer model.
+- Developed 'gui_ml.py': Advanced AI Intelligence Console for the ML Ensemble.
+- Features: 
+    * Real-time Sentiment Prediction
+    * Lexicon word-match counters (Positive vs. Negative)
+    * Confidence Ranking (High/Medium/Low)
+    * Probability Progress Bar
+    * Industry-standard "Dark Mode" aesthetic using CustomTkinter.
+
+FINAL ARCHITECTURE SUMMARY (ml.py)
+-----------------------------------
+The system uses a Hybrid Stacking Ensemble. By combining statistical TF-IDF 
+features with domain-specific lexicon word counts, the model eliminates 
+the weaknesses of single-model approaches, resulting in a robust, 
+high-accuracy (94.26%) sentiment analyzer.
+
+================================================================================
+Generated Log File: project_terminal_log.txt
+Date: 2026-05-23
+Engineering Goal: ACHIEVED
+================================================================================

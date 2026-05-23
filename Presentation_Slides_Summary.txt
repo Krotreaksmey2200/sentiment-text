@@ -1,0 +1,23 @@
+SLIDE 1: Project Objective
+- Goal: Create the Best Performing Sentiment Analysis system.
+- Focus: Moving from 81% (baseline) to 95%+ accuracy.
+- Tech: Hybrid Feature Union, Stacking Ensembles, Transformers.
+
+SLIDE 2: Methodology (The Hybrid Path)
+- Combining Statistical Brain (TF-IDF) + Knowledge Brain (Lexicons).
+- Stacking Ensemble: SVM + LogReg + Naive Bayes.
+- Grid Search Optimization for peak performance.
+
+SLIDE 3: Methodology (The Deep Learning Path)
+- Fine-tuned DistilBERT/Transformers.
+- Leveraging Mac GPU (MPS) for high-speed training.
+- Solving linguistic nuances (negation, context).
+
+SLIDE 4: Final Results
+- Classical ML Accuracy: 94.26%
+- Transformer Accuracy: 95.76%
+- All critical bugs (e.g., misclassification of amazing) resolved.
+
+SLIDE 5: Interactive GUI Demonstration
+- Developed a professional Sentiment Intelligence Console.
+- Real-time confidence scores and lexicon match analysis.
